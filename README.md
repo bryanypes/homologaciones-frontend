@@ -1,5 +1,7 @@
 # HomologaIA — Frontend
 
+> **Proyecto académico finalizado.** Ya no está en uso ni recibe mantenimiento; el código se conserva como referencia.
+
 Interfaz web de HomologaIA, el sistema de homologación de asignaturas de la Corporación Universitaria Autónoma del Cauca. El estudiante sube su certificado de notas y pide la homologación; la IA del backend propone equivalencias y el coordinador y el vicerrector deciden.
 
 Este repositorio es solo el frontend (React). La API está en el repositorio `homologaciones-api`.
